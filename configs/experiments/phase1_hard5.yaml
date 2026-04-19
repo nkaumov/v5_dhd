@@ -1,0 +1,30 @@
+phase_name: phase1_hard5
+input_dir: data/test_inputs/phase1_hard5
+artifacts_root: artifacts/runs
+report_root: reports/experiments/phase1_hard5
+allowed_image_extensions:
+  - .jpg
+  - .jpeg
+  - .png
+  - .bmp
+  - .webp
+  - .tif
+  - .tiff
+proxy_metrics:
+  - main_contour_found
+  - candidate_count
+  - main_contour_area_ratio
+  - polygon_vertex_count
+  - closure_gap_px
+  - closure_gap_ratio
+  - line_straightness_score
+  - noise_component_count
+  - json_export_valid
+run_requirements:
+  save_preprocessed: true
+  save_edges: true
+  save_contour_overlays: true
+  save_polygon_overlays: true
+  save_metrics_json: true
+  save_summary_markdown: true
+  save_json_drafts: true
